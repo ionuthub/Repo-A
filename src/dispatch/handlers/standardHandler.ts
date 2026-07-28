@@ -1,4 +1,3 @@
-import type { Order } from "../../types/domain";
 import { registerHandler } from "./registry";
 
 registerHandler({
